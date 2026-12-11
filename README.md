@@ -66,7 +66,7 @@
 
 LiqPay is a Ukrainian payment platform operated by PrivatBank that provides REST APIs for accepting card payments, creating hosted payment pages, processing subscriptions, managing refunds, sending invoices, and conducting card-to-card transfers. It supports Mastercard, Visa, Apple Pay, Google Pay, and Privat24 wallets across 120+ countries, with full fiscalization (RRO) support for Ukrainian merchants.
 
-**Areas:** Payments · Fintech · Ukraine · Cards · Subscription · Invoicing · P2P Transfers · PrivatBank
+**Areas:** Payments · Fintech · Ukraine · Cards · Subscription · Invoicing · P2P Transfers · Privat Bank
 
 ## LiqPay on APIs.io
 
@@ -92,7 +92,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Liqpay Domain Security](https://apis.io/security/liqpay/liqpay-domain-security/)
+- [LiqPay Domain Security](https://apis.io/security/liqpay/liqpay-domain-security/)
 
 #### Plans and pricing (1)
 
@@ -117,24 +117,21 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://liqpay.ua)
-- [Documentation](https://www.liqpay.ua/documentation/en)
-- [Support](https://www.liqpay.ua/en/support)
-- [Terms of service](https://www.liqpay.ua/en/doc/informations)
 
 ## API Evangelist rating
 
-**Kin Score 13.1** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 12.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
+| Discoverability | 69.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 5.0** — human-only
+**Agent readiness 4.9** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,8 +154,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/liqpay/](https://apis.io/providers/liqpay/).
 
